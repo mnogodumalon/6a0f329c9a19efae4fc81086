@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "kategorien",
+      "app_id": "6a0f32850aa14cc364e278a0",
+      "path": "/rest/apps/6a0f32850aa14cc364e278a0/records",
+      "allowed_fields": [
+        "kategorie_beschreibung",
+        "kategorie_farbe",
+        "kategorie_name"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Kategorien — Formular"
+    },
+    {
+      "entity": "notizen",
+      "app_id": "6a0f328f86fec47b691f6109",
+      "path": "/rest/apps/6a0f328f86fec47b691f6109/records",
+      "allowed_fields": [
+        "notiz_titel",
+        "notiz_inhalt",
+        "notiz_prioritaet",
+        "notiz_datum",
+        "notiz_tags"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Notizen — Formular"
+    }
+  ]
+}
